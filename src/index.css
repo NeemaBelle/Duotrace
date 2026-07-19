@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+/* Modal animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes modalSlideUp {
+  from { opacity: 0; transform: translateY(24px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes starPop {
+  0% { transform: scale(0) rotate(-30deg); opacity: 0; }
+  50% { transform: scale(1.25) rotate(8deg); opacity: 1; }
+  75% { transform: scale(0.92) rotate(-3deg); }
+  100% { transform: scale(1) rotate(0); opacity: 1; }
+}
+
+@keyframes starFadeIn {
+  from { opacity: 0; transform: scale(0.6); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes countdownFlash {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+/* Privacy policy prose styles */
+.prose-policy {
+  color: rgba(255,255,255,0.65);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+.prose-policy h1 { color: #fff; font-size: 1.875rem; font-weight: 700; margin-bottom: 0.25rem; }
+.prose-policy h2 { color: #fff; font-size: 1.125rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem; padding-top: 0.5rem; border-top: 1px solid rgba(255,255,255,0.06); }
+.prose-policy h3 { color: rgba(255,255,255,0.85); font-size: 1rem; font-weight: 700; margin-top: 1.5rem; margin-bottom: 0.5rem; }
+.prose-policy p { margin-bottom: 0.9rem; }
+.prose-policy a { color: #22d3ee; text-decoration: underline; word-break: break-word; }
+.prose-policy a:hover { color: #67e8f9; }
+.prose-policy ul { list-style-type: disc; padding-left: 1.5rem; margin-bottom: 0.9rem; }
+.prose-policy ul > li > ul { list-style-type: circle; }
+.prose-policy ol.toc-list { list-style-type: decimal; padding-left: 1.5rem; margin-bottom: 0.9rem; }
+.prose-policy ol.toc-list li { margin-bottom: 0.3rem; }
+.prose-policy li { margin-bottom: 0.35rem; }
+.prose-policy strong { color: rgba(255,255,255,0.85); }
+.prose-policy em { color: rgba(255,255,255,0.55); }
+.prose-policy table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+.prose-policy th { background: rgba(255,255,255,0.06); color: rgba(255,255,255,0.85); font-weight: 600; padding: 0.6rem 0.75rem; text-align: left; border: 1px solid rgba(255,255,255,0.12); }
+.prose-policy td { padding: 0.6rem 0.75rem; border: 1px solid rgba(255,255,255,0.08); vertical-align: top; color: rgba(255,255,255,0.55); }
+.prose-policy td:last-child { text-align: center; white-space: nowrap; }

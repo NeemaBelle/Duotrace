@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 24">
+  <rect width="32" height="24" fill="#c60b1e"/>
+  <rect y="6" width="32" height="12" fill="#ffc400"/>
+  <!-- Shield simplified -->
+  <rect x="13" y="8" width="6" height="8" rx="1" fill="#c60b1e" opacity="0.5"/>
+</svg>

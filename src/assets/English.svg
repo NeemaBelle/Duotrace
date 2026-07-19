@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 24">
+  <!-- US Flag simplified -->
+  <rect width="32" height="24" fill="#B22234"/>
+  <rect y="1.85" width="32" height="1.85" fill="#fff"/>
+  <rect y="5.54" width="32" height="1.85" fill="#fff"/>
+  <rect y="9.23" width="32" height="1.85" fill="#fff"/>
+  <rect y="12.92" width="32" height="1.85" fill="#fff"/>
+  <rect y="16.62" width="32" height="1.85" fill="#fff"/>
+  <rect y="20.31" width="32" height="1.85" fill="#fff"/>
+  <rect width="13" height="12.92" fill="#3C3B6E"/>
+  <!-- Stars simplified as dots -->
+  <circle cx="1.6" cy="1.4" r="0.6" fill="#fff"/>
+  <circle cx="4.3" cy="1.4" r="0.6" fill="#fff"/>
+  <circle cx="7" cy="1.4" r="0.6" fill="#fff"/>
+  <circle cx="9.7" cy="1.4" r="0.6" fill="#fff"/>
+  <circle cx="12.4" cy="1.4" r="0.6" fill="#fff"/>
+  <circle cx="2.95" cy="3.0" r="0.6" fill="#fff"/>
+  <circle cx="5.65" cy="3.0" r="0.6" fill="#fff"/>
+  <circle cx="8.35" cy="3.0" r="0.6" fill="#fff"/>
+  <circle cx="11.05" cy="3.0" r="0.6" fill="#fff"/>
+  <circle cx="1.6" cy="4.6" r="0.6" fill="#fff"/>
+  <circle cx="4.3" cy="4.6" r="0.6" fill="#fff"/>
+  <circle cx="7" cy="4.6" r="0.6" fill="#fff"/>
+  <circle cx="9.7" cy="4.6" r="0.6" fill="#fff"/>
+  <circle cx="12.4" cy="4.6" r="0.6" fill="#fff"/>
+  <circle cx="2.95" cy="6.2" r="0.6" fill="#fff"/>
+  <circle cx="5.65" cy="6.2" r="0.6" fill="#fff"/>
+  <circle cx="8.35" cy="6.2" r="0.6" fill="#fff"/>
+  <circle cx="11.05" cy="6.2" r="0.6" fill="#fff"/>
+  <circle cx="1.6" cy="7.8" r="0.6" fill="#fff"/>
+  <circle cx="4.3" cy="7.8" r="0.6" fill="#fff"/>
+  <circle cx="7" cy="7.8" r="0.6" fill="#fff"/>
+  <circle cx="9.7" cy="7.8" r="0.6" fill="#fff"/>
+  <circle cx="12.4" cy="7.8" r="0.6" fill="#fff"/>
+  <circle cx="2.95" cy="9.4" r="0.6" fill="#fff"/>
+  <circle cx="5.65" cy="9.4" r="0.6" fill="#fff"/>
+  <circle cx="8.35" cy="9.4" r="0.6" fill="#fff"/>
+  <circle cx="11.05" cy="9.4" r="0.6" fill="#fff"/>
+  <circle cx="1.6" cy="11.0" r="0.6" fill="#fff"/>
+  <circle cx="4.3" cy="11.0" r="0.6" fill="#fff"/>
+  <circle cx="7" cy="11.0" r="0.6" fill="#fff"/>
+  <circle cx="9.7" cy="11.0" r="0.6" fill="#fff"/>
+  <circle cx="12.4" cy="11.0" r="0.6" fill="#fff"/>
+</svg>
